@@ -1,0 +1,19 @@
+# Ambientes virtuais
+venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dados (não versionar o CSV)
+data/*.csv
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
